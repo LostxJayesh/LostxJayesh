@@ -1,12 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b16,50:172554,100:b91c1c&height=220&section=header&animation=fadeIn&text=JAYESH%20SAPKALE&fontColor=ffffff&fontSize=42&desc=Your%20Friendly%20Neighborhood%20Developer&descAlignY=72" alt="Jayesh Sapkale — Friendly Neighborhood Developer" />
+<img width="100%" src="assets/header.svg" alt="Jayesh Sapkale — Friendly Neighborhood Developer" />
 
 # 🕷️ Welcome to my Spider-Verse
 
-<img src="https://raw.githubusercontent.com/LostxJayesh/LostxJayesh/HEAD/assets/spider.svg" width="180" alt="Animated spider emblem" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Your+Friendly+Neighborhood+Developer;Building+the+Web+One+Line+at+a+Time;AI+Enthusiast+%7C+Engineering+Student)](https://git.io/typing-svg)
+<img src="assets/spider.svg" width="120" alt="Animated spider emblem" />
 
 **Developer • Student • AI Enthusiast**
 
@@ -59,41 +57,20 @@ const spiderDev = {
 
 ## 📊 Spider-Sense analytics
 
-
 <div align="center">
+  <img width="100%" src="assets/dashboard.svg" alt="GitHub contribution statistics, current and longest streak, 30-day activity graph, annual contribution heatmap and public repository languages" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=LostxJayesh&show_icons=true&bg_color=080b16&title_color=ef4444&text_color=e2e8f0&icon_color=60a5fa&border_color=991b1b" alt="GitHub stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LostxJayesh&layout=compact&bg_color=080b16&title_color=ef4444&text_color=e2e8f0&border_color=991b1b" alt="Top languages" />
-
-### 🔥 Daily patrol streak
-
-<img width="95%" src="https://streak-stats.demolab.com?user=LostxJayesh&amp;background=080B16&amp;border=991B1B&amp;ring=EF4444&amp;fire=EF4444&amp;currStreakNum=FFFFFF&amp;sideNums=60A5FA&amp;currStreakLabel=EF4444&amp;sideLabels=E2E8F0&amp;dates=94A3B8" alt="GitHub contribution streak" />
-
-### 📈 Web-slinging activity
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=LostxJayesh&bg_color=080b16&color=ef4444&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="Contribution activity" />
-
-</div>
-
-## 🗓️ Spider-Verse contribution calendar
-
-<div align="center">
-
-<img width="95%" src="https://ghchart.rshah.org/b91c1c/LostxJayesh" alt="Annual GitHub contribution heatmap" />
-
-![Profile views](https://komarev.com/ghpvc/?username=LostxJayesh&amp;color=b91c1c&amp;style=for-the-badge&amp;label=SPIDER+SIGHTINGS)
-
-[![Followers](https://img.shields.io/github/followers/LostxJayesh?style=for-the-badge&amp;color=172554&amp;label=ALLIES)](https://github.com/LostxJayesh?tab=followers)
-
+  [![Profile views](https://komarev.com/ghpvc/?username=LostxJayesh&color=b91c1c&style=for-the-badge&label=SPIDER+SIGHTINGS)](https://github.com/LostxJayesh)
+  [![Followers](https://img.shields.io/github/followers/LostxJayesh?style=for-the-badge&color=172554&label=ALLIES)](https://github.com/LostxJayesh?tab=followers)
 </div>
 
 ## 🐍 Swinging through my contributions
 
 <div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/LostxJayesh/LostxJayesh/output/spider-snake.svg" alt="Animated contribution snake — available after the workflow runs" />
-
+  <img width="100%" src="assets/spider-snake.svg" alt="Animated GitHub contribution snake" />
 </div>
+
+[View my GitHub contributions](https://github.com/LostxJayesh#contribution-activity) · [Refresh status](https://github.com/LostxJayesh/LostxJayesh/actions/workflows/spider-snake.yml)
 
 ## 🎯 Current missions
 
@@ -109,6 +86,6 @@ const spiderDev = {
 
 **Thanks for swinging by!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:b91c1c,50:172554,100:080b16&height=110&section=footer" alt="Spider-Verse footer" />
+<img width="100%" src="assets/footer.svg" alt="Spider-Verse footer" />
 
 </div>

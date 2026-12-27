@@ -1,0 +1,55 @@
+name: Spider contribution animation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/spider-snake.yml'
+      - 'scripts/render_dashboard.py'
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: spider-profile
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render dashboard
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/render_dashboard.py
+      - name: Publish dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dashboard.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile dashboard"
+            git push
+          fi
+  snake:
+    runs-on: ubuntu-latest
+    needs: generate
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: assets/spider-snake.svg?color_snake=#60a5fa&color_dots=#263246,#7f1d1d,#b91c1c,#ef4444,#fca5a5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish snake
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/spider-snake.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh animated contribution snake"
+            git push
+          fi
